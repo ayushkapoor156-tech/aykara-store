@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AYKARA — SHOP SMART • LIVE STYLISH | Luxury Fashion & Lifestyle</title>
+  <meta name="description" content="AYKARA by Mr Ayush Kapoor — International luxury black and champagne-gold fashion, oversized streetwear, tailoring, and lifestyle essentials. Flagship Studio: Kangra, Dharamshala, Himachal Pradesh." />
+  <meta name="keywords" content="AYKARA, aykaraofficial01, luxury fashion India, Dharamshala flagship studio, Mr Ayush Kapoor, SHOP SMART LIVE STYLISH" />
+  <meta name="author" content="Mr Ayush Kapoor" />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#08080A',
+            charcoal: '#111115',
+            surface: '#17171C',
+            gold: {
+              DEFAULT: '#D4AF7A',
+              light: '#E8CFA6',
+              dark: '#A88450',
+              muted: 'rgba(212, 175, 122, 0.14)'
+            },
+            ivory: '#F5F2EB',
+            muted: '#9A968E'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #08080A;
+      color: #F5F2EB;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3DFBE 0%, #D4AF7A 50%, #A88450 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .gold-border {
+      border-color: rgba(212, 175, 122, 0.24);
+    }
+    .gold-glow:hover {
+      box-shadow: 0 10px 35px -10px rgba(212, 175, 122, 0.28);
+    }
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #08080A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2C2923;
+      border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF7A;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-obsidian">
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-charcoal border-b gold-border text-[11px] tracking-[0.22em] uppercase text-center py-2.5 px-4 text-gold-light">
+    Complimentary Insured Express Shipping • Flagship Studio: Kangra, Dharamshala (H.P.)
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="sticky top-0 z-40 bg-obsidian/90 backdrop-blur-md border-b gold-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Mobile Menu Button -->
+      <button onclick="toggleMobileMenu()" class="lg:hidden text-ivory hover:text-gold p-2" aria-label="Open Menu">
+        <i class="fa-solid fa-bars text-lg"></i>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#home" class="flex flex-col items-center lg:items-start group">
+        <span class="font-serif text-2xl sm:text-3xl tracking-[0.28em] font-semibold gold-gradient-text">AYKARA</span>
+        <span class="text-[9px] tracking-[0.26em] text-muted uppercase mt-0.5">Shop Smart • Live Stylish</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center space-x-8 text-xs tracking-[0.2em] uppercase text-ivory/80">
+        <a href="#home" class="hover:text-gold transition">Home</a>
+        <a href="#collections" class="hover:text-gold transition">Collections</a>
+        <a href="#about" class="hover:text-gold transition">About</a>
+        <a href="#tracking" class="hover:text-gold transition">Track Order</a>
+        <a href="#reviews" class="hover:text-gold transition">Reviews</a>
+        <a href="#contact" class="hover:text-gold transition">Contact</a>
+      </nav>
+
+      <!-- Right Actions -->
+      <div class="flex items-center space-x-3 sm:space-x-4">
+        <a href="https://instagram.com/aykaraofficial01" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center text-muted hover:text-gold transition text-sm" title="@aykaraofficial01">
+          <i class="fa-brands fa-instagram text-base"></i>
+        </a>
+
+        <!-- Owner Admin Lock Button -->
+        <button onclick="openAdminModal()" class="flex items-center justify-center w-9 h-9 rounded-full border gold-border hover:border-gold text-gold hover:bg-gold hover:text-obsidian transition" title="Owner Product Manager" aria-label="Owner Admin">
+          <i class="fa-solid fa-lock text-xs"></i>
+        </button>
+
+        <button onclick="openCart()" class="relative flex items-center space-x-2 border gold-border hover:border-gold px-3.5 py-2 rounded-full transition group">
+          <i class="fa-solid fa-bag-shopping text-gold text-sm"></i>
+          <span class="text-xs tracking-[0.15em] uppercase hidden sm:inline text-ivory group-hover:text-gold">Bag</span>
+          <span id="cart-count" class="bg-gold text-obsidian text-[10px] font-semibold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-charcoal border-b gold-border px-6 py-5 space-y-4 text-xs tracking-[0.2em] uppercase">
+      <a href="#home" onclick="toggleMobileMenu()" class="block text-ivory hover:text-gold">Home</a>
+      <a href="#collections" onclick="toggleMobileMenu()" class="block text-ivory hover:text-gold">Collections</a>
+      <a href="#about" onclick="toggleMobileMenu()" class="block text-ivory hover:text-gold">About AYKARA</a>
+      <a href="#tracking" onclick="toggleMobileMenu()" class="block text-ivory hover:text-gold">Track Order</a>
+      <a href="#reviews" onclick="toggleMobileMenu()" class="block text-ivory hover:text-gold">Customer Reviews</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block text-ivory hover:text-gold">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="home" class="relative min-h-[86vh] flex items-center border-b gold-border overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_75%_30%,rgba(212,175,122,0.12),transparent_55%)] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+      <div class="lg:col-span-7 space-y-7">
+        <div class="inline-flex items-center space-x-3 border gold-border bg-charcoal/80 px-4 py-1.5 rounded-full">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+          <span class="text-[11px] tracking-[0.25em] uppercase text-gold-light">Maison AYKARA • Curated Luxury</span>
+        </div>
+
+        <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-normal leading-[1.08] tracking-tight text-ivory">
+          Refined Silhouettes for the <span class="italic gold-gradient-text">Modern Connoisseur.</span>
+        </h1>
+
+        <p class="text-muted text-sm sm:text-base max-w-xl leading-relaxed font-light">
+          Founded by <span class="text-ivory font-normal">Mr Ayush Kapoor</span>, AYKARA blends timeless luxury craftsmanship with contemporary poise. Discover statement pieces crafted for effortless distinction—<span class="text-gold-light">Shop Smart • Live Stylish</span>.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-4 pt-2">
+          <a href="#collections" class="bg-gold hover:bg-gold-light text-obsidian font-medium text-xs tracking-[0.22em] uppercase px-8 py-4 transition">
+            Explore Collection
+          </a>
+          <a href="#tracking" class="border gold-border hover:border-gold text-ivory hover:text-gold text-xs tracking-[0.22em] uppercase px-7 py-4 transition">
+            Track Your Order
+          </a>
+        </div>
+
+        <!-- Trust Highlights -->
+        <div class="grid grid-cols-3 gap-6 pt-8 border-t gold-border max-w-lg">
+          <div>
+            <p class="font-serif text-2xl text-gold">100%</p>
+            <p class="text-[11px] tracking-[0.15em] uppercase text-muted mt-1">Authentic Quality</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl text-gold">48h</p>
+            <p class="text-[11px] tracking-[0.15em] uppercase text-muted mt-1">Priority Dispatch</p>
+          </div>
+          <div>
+            <p class="font-serif text-2xl text-gold">4.9 ★</p>
+            <p class="text-[11px] tracking-[0.15em] uppercase text-muted mt-1">Client Rating</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Editorial Showcase Card -->
+      <div class="lg:col-span-5">
+        <div class="relative border gold-border bg-charcoal p-3 rounded-sm gold-glow transition duration-500">
+          <div class="aspect-[4/5] overflow-hidden bg-surface relative">
+            <img
+              src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80"
+              alt="AYKARA Signature Editorial Look"
+              class="w-full h-full object-cover object-center opacity-90 hover:scale-105 transition duration-700"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian via-transparent to-transparent"></div>
+            <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between">
+              <div>
+                <p class="text-[10px] tracking-[0.24em] uppercase text-gold">Signature Edition</p>
+                <p class="font-serif text-2xl text-ivory mt-0.5">Noir & Champagne Capsule</p>
+              </div>
+              <a href="#collections" class="w-10 h-10 rounded-full border gold-border bg-obsidian/80 flex items-center justify-center text-gold hover:bg-gold hover:text-obsidian transition" aria-label="View Capsule">
+                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 & 3. PRODUCT CATEGORIES & GALLERY -->
+  <section id="collections" class="py-20 lg:py-28 border-b gold-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <p class="text-xs tracking-[0.25em] uppercase text-gold mb-2">Curated Catalogue</p>
+          <h2 class="font-serif text-3xl sm:text-5xl text-ivory font-normal">The AYKARA Collection</h2>
+        </div>
+
+        <!-- Category Filters -->
+        <div id="category-filters" class="flex flex-wrap gap-2.5">
+          <button onclick="filterCategory('All')" data-cat="All" class="cat-btn active bg-gold text-obsidian text-xs tracking-[0.18em] uppercase px-5 py-2.5 font-medium transition">All Pieces</button>
+          <button onclick="filterCategory('Apparel')" data-cat="Apparel" class="cat-btn border gold-border text-ivory/80 hover:border-gold text-xs tracking-[0.18em] uppercase px-5 py-2.5 transition">Apparel</button>
+          <button onclick="filterCategory('Watches & Jewelry')" data-cat="Watches & Jewelry" class="cat-btn border gold-border text-ivory/80 hover:border-gold text-xs tracking-[0.18em] uppercase px-5 py-2.5 transition">Timepieces & Jewelry</button>
+          <button onclick="filterCategory('Bags & Leather')" data-cat="Bags & Leather" class="cat-btn border gold-border text-ivory/80 hover:border-gold text-xs tracking-[0.18em] uppercase px-5 py-2.5 transition">Bags & Leather</button>
+          <button onclick="filterCategory('Fragrance')" data-cat="Fragrance" class="cat-btn border gold-border text-ivory/80 hover:border-gold text-xs tracking-[0.18em] uppercase px-5 py-2.5 transition">Fragrance</button>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+    </div>
+  </section>
+
+  <!-- 8. ABOUT AYKARA -->
+  <section id="about" class="py-20 lg:py-28 bg-charcoal/60 border-b gold-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-5">
+        <div class="border gold-border p-3 bg-obsidian">
+          <img
+            src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80"
+            alt="AYKARA Atelier Craftsmanship"
+            class="w-full aspect-[4/4] object-cover opacity-90"
+          />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-6">
+        <p class="text-xs tracking-[0.25em] uppercase text-gold">Our Heritage & Philosophy</p>
+        <h2 class="font-serif text-3xl sm:text-5xl text-ivory font-normal leading-tight">
+          Crafted with Intention. Defined by Quiet Luxury.
+        </h2>
+        <p class="text-muted text-sm sm:text-base leading-relaxed font-light">
+          Established under the vision of <span class="text-ivory font-medium">Mr Ayush Kapoor</span>, <span class="text-ivory font-medium">AYKARA</span> was born from a singular belief: true luxury does not shout—it endures. Rooted in our Flagship Studio in <span class="text-gold-light">Kangra, Dharamshala, Himachal Pradesh</span>, every garment, timepiece, and accessory is curated with meticulous attention to silhouette, texture, and longevity.
+        </p>
+        <p class="text-muted text-sm sm:text-base leading-relaxed font-light">
+          Guided by our signature philosophy—<span class="text-gold italic font-serif text-lg">“Shop Smart • Live Stylish”</span>—we bridge international luxury aesthetics with effortless everyday wearability, ensuring each piece becomes a lasting staple in your wardrobe.
+        </p>
+
+        <div class="grid sm:grid-cols-3 gap-5 pt-4">
+          <div class="border gold-border bg-obsidian/70 p-4">
+            <i class="fa-regular fa-gem text-gold mb-2.5 text-base"></i>
+            <h3 class="font-serif text-lg text-ivory">Artisanal Finish</h3>
+            <p class="text-xs text-muted mt-1 leading-relaxed">Premium fabrics and precision detailing across every release.</p>
+          </div>
+          <div class="border gold-border bg-obsidian/70 p-4">
+            <i class="fa-solid fa-shield-halved text-gold mb-2.5 text-base"></i>
+            <h3 class="font-serif text-lg text-ivory">Trusted Checkout</h3>
+            <p class="text-xs text-muted mt-1 leading-relaxed">Encrypted payments, transparent pricing, and insured delivery.</p>
+          </div>
+          <div class="border gold-border bg-obsidian/70 p-4">
+            <i class="fa-solid fa-mountain-sun text-gold mb-2.5 text-base"></i>
+            <h3 class="font-serif text-lg text-ivory">Dharamshala Studio</h3>
+            <p class="text-xs text-muted mt-1 leading-relaxed">Designed and curated in Kangra, Himachal Pradesh.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. LIVE ORDER TRACKING -->
+  <section id="tracking" class="py-20 lg:py-24 border-b gold-border">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-[0.25em] uppercase text-gold mb-2">Concierge Logistics</p>
+        <h2 class="font-serif text-3xl sm:text-5xl text-ivory font-normal">Track Your Order</h2>
+        <p class="text-muted text-sm mt-3">Enter your AYKARA Order ID (e.g., <button onclick="fillDemoTracking()" class="text-gold underline hover:text-gold-light">AYK-10294</button>) to view live dispatch status.</p>
+      </div>
+
+      <div class="border gold-border bg-charcoal p-6 sm:p-8">
+        <form onsubmit="handleTrackOrder(event)" class="flex flex-col sm:flex-row gap-3">
+          <input
+            type="text"
+            id="tracking-input"
+            placeholder="Enter Order ID (e.g. AYK-10294)"
+            value="AYK-10294"
+            required
+            class="flex-1 bg-obsidian border gold-border focus:border-gold outline-none px-4 py-3.5 text-sm text-ivory tracking-wider uppercase"
+          />
+          <button type="submit" class="bg-gold hover:bg-gold-light text-obsidian font-medium text-xs tracking-[0.2em] uppercase px-8 py-3.5 transition">
+            Track Shipment
+          </button>
+        </form>
+
+        <!-- Tracking Result Output -->
+        <div id="tracking-result" class="mt-8 pt-8 border-t gold-border"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CUSTOMER REVIEWS -->
+  <section id="reviews" class="py-20 lg:py-28 bg-charcoal/50 border-b gold-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+        <div>
+          <p class="text-xs tracking-[0.25em] uppercase text-gold mb-2">Client Voices</p>
+          <h2 class="font-serif text-3xl sm:text-5xl text-ivory font-normal">Verified Customer Reviews</h2>
+        </div>
+        <button onclick="toggleReviewForm()" class="border gold-border hover:border-gold text-gold text-xs tracking-[0.2em] uppercase px-6 py-3 transition self-start md:self-auto">
+          + Write a Review
+        </button>
+      </div>
+
+      <!-- Add Review Form (Collapsible) -->
+      <form id="review-form" onsubmit="submitReview(event)" class="hidden mb-10 border gold-border bg-obsidian p-6 sm:p-8 space-y-4">
+        <h3 class="font-serif text-2xl text-ivory">Share Your AYKARA Experience</h3>
+        <div class="grid sm:grid-cols-3 gap-4">
+          <input type="text" id="rev-name" placeholder="Your Name" required class="bg-charcoal border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory" />
+          <input type="text" id="rev-city" placeholder="City (e.g. Dharamshala, Delhi)" required class="bg-charcoal border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory" />
+          <select id="rev-rating" class="bg-charcoal border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory">
+            <option value="5">★★★★★ (5.0 — Exceptional)</option>
+            <option value="4">★★★★☆ (4.0 — Very Good)</option>
+          </select>
+        </div>
+        <textarea id="rev-text" rows="3" placeholder="Tell us about the fit, quality, and packaging..." required class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory"></textarea>
+        <button type="submit" class="bg-gold hover:bg-gold-light text-obsidian font-medium text-xs tracking-[0.2em] uppercase px-7 py-3 transition">
+          Publish Review
+        </button>
+      </form>
+
+      <!-- Reviews Grid -->
+      <div id="reviews-grid" class="grid md:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- 7. CONTACT US PAGE / SECTION -->
+  <section id="contact" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 space-y-6">
+        <p class="text-xs tracking-[0.25em] uppercase text-gold">Client Concierge</p>
+        <h2 class="font-serif text-3xl sm:text-5xl text-ivory font-normal">Get in Touch</h2>
+        <p class="text-muted text-sm leading-relaxed font-light">
+          Have a question regarding sizing, bespoke styling, or an existing order? Reach out directly to our concierge desk or connect with us on Instagram.
+        </p>
+
+        <div class="space-y-5 pt-3 border-t gold-border text-sm">
+          <div class="flex items-start space-x-4">
+            <i class="fa-solid fa-user-tie text-gold mt-1"></i>
+            <div>
+              <p class="text-xs tracking-[0.18em] uppercase text-muted">Founder & Owner</p>
+              <p class="text-ivory mt-0.5 font-medium">Mr Ayush Kapoor</p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4">
+            <i class="fa-solid fa-location-dot text-gold mt-1"></i>
+            <div>
+              <p class="text-xs tracking-[0.18em] uppercase text-muted">Flagship Studio</p>
+              <p class="text-ivory mt-0.5">Himachal Pradesh, Kangra, Dharamshala</p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4">
+            <i class="fa-regular fa-envelope text-gold mt-1"></i>
+            <div>
+              <p class="text-xs tracking-[0.18em] uppercase text-muted">Official Email</p>
+              <a href="mailto:Aykaraofficial01@gmail.com" class="text-ivory hover:text-gold transition mt-0.5 block">Aykaraofficial01@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4">
+            <i class="fa-brands fa-instagram text-gold mt-1"></i>
+            <div>
+              <p class="text-xs tracking-[0.18em] uppercase text-muted">Instagram</p>
+              <a href="https://instagram.com/aykaraofficial01" target="_blank" rel="noopener noreferrer" class="text-gold hover:text-gold-light transition mt-0.5 block">@aykaraofficial01</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="lg:col-span-7">
+        <form onsubmit="handleContactSubmit(event)" class="border gold-border bg-charcoal p-6 sm:p-10 space-y-5">
+          <h3 class="font-serif text-2xl text-ivory">Send a Direct Message</h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[11px] tracking-[0.18em] uppercase text-muted mb-2">Full Name</label>
+              <input type="text" required placeholder="Your Name" class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory" />
+            </div>
+            <div>
+              <label class="block text-[11px] tracking-[0.18em] uppercase text-muted mb-2">Email Address</label>
+              <input type="email" required placeholder="you@example.com" class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory" />
+            </div>
+          </div>
+          <div>
+            <label class="block text-[11px] tracking-[0.18em] uppercase text-muted mb-2">Subject</label>
+            <select class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory">
+              <option>Styling & Product Inquiry</option>
+              <option>Order & Delivery Support</option>
+              <option>Flagship Studio Appointment (Dharamshala)</option>
+              <option>Press & Collaborations</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-[11px] tracking-[0.18em] uppercase text-muted mb-2">Message</label>
+            <textarea rows="4" required placeholder="How may AYKARA assist you?" class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory"></textarea>
+          </div>
+          <button type="submit" class="w-full sm:w-auto bg-gold hover:bg-gold-light text-obsidian font-medium text-xs tracking-[0.22em] uppercase px-9 py-4 transition">
+            Send Inquiry
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-charcoal border-t gold-border py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-4 gap-10 pb-10 border-b gold-border">
+        <div class="md:col-span-2 space-y-3">
+          <p class="font-serif text-3xl tracking-[0.28em] gold-gradient-text font-semibold">AYKARA</p>
+          <p class="text-[11px] tracking-[0.24em] uppercase text-gold-light">Shop Smart • Live Stylish</p>
+          <p class="text-xs text-muted max-w-md leading-relaxed pt-2">
+            Owned & curated by Mr Ayush Kapoor. Flagship Studio located in Kangra, Dharamshala, Himachal Pradesh.
+          </p>
+        </div>
+
+        <div class="space-y-2.5 text-xs">
+          <p class="tracking-[0.2em] uppercase text-gold mb-3">Navigation</p>
+          <a href="#home" class="block text-muted hover:text-ivory">Home</a>
+          <a href="#collections" class="block text-muted hover:text-ivory">Collections</a>
+          <a href="#about" class="block text-muted hover:text-ivory">About AYKARA</a>
+          <a href="#tracking" class="block text-muted hover:text-ivory">Track Order</a>
+        </div>
+
+        <div class="space-y-2.5 text-xs">
+          <p class="tracking-[0.2em] uppercase text-gold mb-3">Connect</p>
+          <p class="text-muted">Kangra, Dharamshala, H.P.</p>
+          <a href="mailto:Aykaraofficial01@gmail.com" class="block text-muted hover:text-gold">Aykaraofficial01@gmail.com</a>
+          <a href="https://instagram.com/aykaraofficial01" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 text-gold hover:text-gold-light pt-1">
+            <i class="fa-brands fa-instagram"></i>
+            <span>@aykaraofficial01</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-muted gap-3">
+        <p>© 2026 AYKARA by Mr Ayush Kapoor. All Rights Reserved.</p>
+        <p class="tracking-[0.18em] uppercase">Shop Smart • Live Stylish</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- OWNER ADMIN MODAL (ADD / DELETE PRODUCTS & EXPORT CODE) -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-charcoal border gold-border max-w-2xl w-full p-6 sm:p-8 relative my-8 max-h-[90vh] overflow-y-auto">
+      <button onclick="closeAdminModal()" class="absolute top-4 right-4 w-9 h-9 bg-obsidian border gold-border text-ivory hover:text-gold flex items-center justify-center">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Step 1: Password Gate -->
+      <div id="admin-login" class="space-y-5 py-4">
+        <div>
+          <p class="text-[10px] tracking-[0.24em] uppercase text-gold">Founder Access</p>
+          <h3 class="font-serif text-3xl text-ivory mt-1">AYKARA Studio Manager</h3>
+          <p class="text-xs text-muted mt-1">Enter owner password to add or remove garments, prices, and photos.</p>
+        </div>
+        <form onsubmit="verifyAdminPass(event)" class="space-y-4">
+          <input type="password" id="admin-pass-input" placeholder="Enter Admin Password" required class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-4 py-3 text-sm text-ivory" />
+          <button type="submit" class="bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs tracking-[0.22em] uppercase px-7 py-3.5 transition">
+            Unlock Manager
+          </button>
+        </form>
+      </div>
+
+      <!-- Step 2: Product Manager Panel -->
+      <div id="admin-panel" class="hidden space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b gold-border pb-4 pr-8">
+          <div>
+            <p class="text-[10px] tracking-[0.24em] uppercase text-gold">Inventory Control</p>
+            <h3 class="font-serif text-2xl sm:text-3xl text-ivory">Add & Manage Products</h3>
+          </div>
+          <button onclick="exportUpdatedHTML()" class="border border-gold text-gold hover:bg-gold hover:text-obsidian text-[11px] tracking-[0.16em] uppercase px-4 py-2.5 transition">
+            <i class="fa-solid fa-copy mr-1.5"></i>Copy Updated HTML
+          </button>
+        </div>
+
+        <form onsubmit="addNewProduct(event)" class="bg-obsidian/80 border gold-border p-4 sm:p-5 space-y-4">
+          <div class="grid sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Product / Outfit Name</label>
+              <input type="text" id="adm-name" placeholder="e.g. Obsidian Oversized Hoodie" required class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+            </div>
+            <div>
+              <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Price (₹ INR)</label>
+              <input type="number" id="adm-price" min="1" placeholder="e.g. 2499" required class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Category</label>
+              <select id="adm-category" class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory">
+                <option value="Apparel">Apparel</option>
+                <option value="Watches & Jewelry">Watches & Jewelry</option>
+                <option value="Bags & Leather">Bags & Leather</option>
+                <option value="Fragrance">Fragrance</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Sizes (Comma Separated)</label>
+              <input type="text" id="adm-sizes" value="S, M, L, XL" required class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-3.5">
+            <div>
+              <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Photo URL (Optional)</label>
+              <input type="url" id="adm-img-url" placeholder="https://..." class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+            </div>
+            <div>
+              <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Or Upload Photo From Phone</label>
+              <input type="file" id="adm-img-file" accept="image/*" class="w-full bg-charcoal border gold-border px-3 py-2 text-[11px] text-muted" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[10px] tracking-[0.18em] uppercase text-muted mb-1.5">Short Description</label>
+            <textarea id="adm-desc" rows="2" placeholder="Fabric quality, fit, and styling details..." required class="w-full bg-charcoal border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs tracking-[0.22em] uppercase py-3 transition">
+            + Add Product to Store
+          </button>
+        </form>
+
+        <!-- Current Products List -->
+        <div class="space-y-2.5">
+          <p class="text-xs tracking-[0.18em] uppercase text-gold">Active Products (<span id="adm-prod-count">0</span>)</p>
+          <div id="adm-product-list" class="space-y-2 max-h-56 overflow-y-auto pr-1"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRODUCT QUICK-VIEW MODAL -->
+  <div id="product-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-charcoal border gold-border max-w-2xl w-full overflow-hidden relative">
+      <button onclick="closeProductModal()" class="absolute top-4 right-4 w-9 h-9 bg-obsidian border gold-border text-ivory hover:text-gold flex items-center justify-center z-10">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="modal-content" class="grid sm:grid-cols-2"></div>
+    </div>
+  </div>
+
+  <!-- 4 & 5. SHOPPING CART & SECURE CHECKOUT DRAWER -->
+  <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
+    <div onclick="closeCart()" class="absolute inset-0 bg-black/75 backdrop-blur-xs"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-full max-w-md bg-charcoal border-l gold-border flex flex-col justify-between p-6 overflow-y-auto">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b gold-border">
+          <div>
+            <h3 class="font-serif text-2xl text-ivory">Your Shopping Bag</h3>
+            <p class="text-[11px] tracking-[0.18em] uppercase text-gold mt-0.5">Complimentary Insured Delivery</p>
+          </div>
+          <button onclick="closeCart()" class="text-muted hover:text-ivory p-2">
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+
+        <!-- Cart Items Container -->
+        <div id="cart-items" class="py-6 space-y-4"></div>
+
+        <!-- Checkout Form (Shown when items > 0) -->
+        <form id="checkout-form" onsubmit="completeCheckout(event)" class="hidden pt-5 border-t gold-border space-y-3.5">
+          <p class="text-xs tracking-[0.2em] uppercase text-gold">Secure Express Checkout</p>
+          <input type="text" id="chk-name" placeholder="Full Name" required class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+          <input type="email" id="chk-email" placeholder="Email for Order Receipt" required class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+          <input type="text" id="chk-address" placeholder="Shipping Address & City" required class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory" />
+          <select id="chk-payment" class="w-full bg-obsidian border gold-border focus:border-gold outline-none px-3.5 py-2.5 text-xs text-ivory">
+            <option>UPI / QR Instant Pay (256-Bit Encrypted)</option>
+            <option>Credit / Debit Card (Visa, Mastercard, RuPay)</option>
+            <option>Cash on Delivery (Verified Orders)</option>
+          </select>
+          <button type="submit" class="w-full bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs tracking-[0.22em] uppercase py-3.5 transition">
+            Place Secure Order
+          </button>
+        </form>
+      </div>
+
+      <!-- Cart Subtotal Footer -->
+      <div id="cart-footer" class="pt-5 border-t gold-border space-y-3">
+        <div class="flex justify-between text-sm">
+          <span class="text-muted">Subtotal</span>
+          <span id="cart-subtotal" class="font-serif text-xl text-gold">₹0</span>
+        </div>
+        <p class="text-[11px] text-muted flex items-center gap-2">
+          <i class="fa-solid fa-lock text-gold"></i> SSL Encrypted Luxury Checkout
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2"></div>
+
+  <script>
+    // OWNER PASSWORD (Change if desired)
+    const ADMIN_PASS = 'aykara123';
+    const STORAGE_KEY = 'aykara_products_v1';
+
+    // DEFAULT PRODUCT CATALOGUE
+    const defaultProducts = [
+      {
+        id: 1,
+        name: 'Noir Atelier Tailored Overcoat',
+        category: 'Apparel',
+        price: 8999,
+        sizes: ['S', 'M', 'L', 'XL'],
+        image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80',
+        desc: 'Structured double-breasted wool-blend overcoat finished with satin champagne lining and horn buttons.'
+      },
+      {
+        id: 2,
+        name: 'Aurelia Chronograph 40mm',
+        category: 'Watches & Jewelry',
+        price: 14500,
+        sizes: ['Standard'],
+        image: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=800&q=80',
+        desc: 'Sapphire crystal dress timepiece featuring a sunray obsidian dial and brushed champagne-gold case.'
+      },
+      {
+        id: 3,
+        name: 'Sovereign Structured Tote',
+        category: 'Bags & Leather',
+        price: 6499,
+        sizes: ['One Size'],
+        image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80',
+        desc: 'Full-grain matte black vegan calfskin silhouette accented with custom brushed gold hardware.'
+      },
+      {
+        id: 4,
+        name: 'Oud & Champagne Extrait 100ml',
+        category: 'Fragrance',
+        price: 4299,
+        sizes: ['100ml'],
+        image: 'https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=800&q=80',
+        desc: 'Warm Himalayan cedar, aged saffron, and sparkling bergamot bottled in smoked obsidian glass.'
+      },
+      {
+        id: 5,
+        name: 'Velour Draped Evening Shirt',
+        category: 'Apparel',
+        price: 3799,
+        sizes: ['S', 'M', 'L', 'XL'],
+        image: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=800&q=80',
+        desc: 'Relaxed luxury drape crafted from breathable silk-touch weave with concealed placket detailing.'
+      },
+      {
+        id: 6,
+        name: 'Celeste Champagne Link Cuff',
+        category: 'Watches & Jewelry',
+        price: 2999,
+        sizes: ['Adjustable'],
+        image: 'https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=800&q=80',
+        desc: '18K champagne-gold PVD plated stainless steel bracelet engineered for tarnish-free brilliance.'
+      },
+      {
+        id: 7,
+        name: 'Monolith Crossbody Satchel',
+        category: 'Bags & Leather',
+        price: 5199,
+        sizes: ['One Size'],
+        image: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80',
+        desc: 'Minimalist architectural crossbody with magnetic clasp and suede-lined interior compartments.'
+      },
+      {
+        id: 8,
+        name: 'Nocturne Silk Blend Trousers',
+        category: 'Apparel',
+        price: 4599,
+        sizes: ['30', '32', '34', '36'],
+        image: 'https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80',
+        desc: 'Pleated wide-leg tailored trousers designed for fluid movement and crisp evening refinement.'
+      }
+    ];
+
+    function loadProducts() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+        }
+      } catch (e) {}
+      return [...defaultProducts];
+    }
+
+    function saveProducts() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(products));
+      } catch (e) {}
+    }
+
+    let products = loadProducts();
+    let activeCategory = 'All';
+    let isAdminUnlocked = false;
+
+    // STATE
+    let cart = [];
+    let orders = {
+      'AYK-10294': {
+        id: 'AYK-10294',
+        customer: 'Aarav Sharma',
+        items: 'Noir Atelier Tailored Overcoat (L)',
+        statusStep: 3,
+        eta: 'Arriving Tomorrow by 6:00 PM',
+        hub: 'Dispatched from AYKARA Studio Hub — Kangra, Dharamshala'
+      }
+    };
+
+    let reviews = [
+      {
+        name: 'Riya Malhotra',
+        city: 'Chandigarh',
+        rating: 5,
+        text: 'The fabric drape and packaging feel genuinely international. My order arrived in two days with a personalized note.'
+      },
+      {
+        name: 'Kabir Verma',
+        city: 'New Delhi',
+        rating: 5,
+        text: 'Ordered the Aurelia Chronograph and Nocturne Trousers—effortless luxury fit and super smooth checkout.'
+      },
+      {
+        name: 'Ananya Thakur',
+        city: 'Dharamshala',
+        rating: 5,
+        text: 'Proud to see such a refined luxury house from Himachal Pradesh. Every detail screams sophistication.'
+      }
+    ];
+
+    // RENDER PRODUCTS
+    function renderProducts(category = activeCategory) {
+      activeCategory = category;
+      const grid = document.getElementById('product-grid');
+      const filtered = category === 'All' ? products : products.filter(p => p.category === category);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<p class="col-span-full text-center text-muted py-10">No pieces found in this category.</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <div class="group border gold-border bg-charcoal/80 flex flex-col justify-between gold-glow transition duration-300">
+          <div>
+            <div class="relative aspect-[4/5] overflow-hidden bg-surface">
+              <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" />
+              <button onclick="openProductModal(${p.id})" class="absolute bottom-3 left-3 right-3 bg-obsidian/90 hover:bg-gold text-ivory hover:text-obsidian border gold-border text-[11px] tracking-[0.2em] uppercase py-2.5 opacity-0 group-hover:opacity-100 transition duration-300">
+                Quick View
+              </button>
+            </div>
+            <div class="p-5">
+              <p class="text-[10px] tracking-[0.22em] uppercase text-gold">${p.category}</p>
+              <h3 class="font-serif text-xl text-ivory mt-1">${p.name}</h3>
+              <p class="text-sm text-gold-light font-medium mt-2">₹${Number(p.price).toLocaleString('en-IN')}</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5">
+            <button onclick="addToCart(${p.id}, '${p.sizes[0] || 'Standard'}')" class="w-full border gold-border hover:bg-gold hover:text-obsidian text-ivory text-[11px] tracking-[0.2em] uppercase py-3 transition">
+              + Add to Bag
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterCategory(cat) {
+      document.querySelectorAll('.cat-btn').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.className = 'cat-btn active bg-gold text-obsidian text-xs tracking-[0.18em] uppercase px-5 py-2.5 font-medium transition';
+        } else {
+          btn.className = 'cat-btn border gold-border text-ivory/80 hover:border-gold text-xs tracking-[0.18em] uppercase px-5 py-2.5 transition';
+        }
+      });
+      renderProducts(cat);
+    }
+
+    // ADMIN PRODUCT MANAGER
+    function openAdminModal() {
+      document.getElementById('admin-modal').classList.remove('hidden');
+      if (isAdminUnlocked) {
+        document.getElementById('admin-login').classList.add('hidden');
+        document.getElementById('admin-panel').classList.remove('hidden');
+        renderAdminProductList();
+      } else {
+        document.getElementById('admin-login').classList.remove('hidden');
+        document.getElementById('admin-panel').classList.add('hidden');
+      }
+    }
+
+    function closeAdminModal() {
+      document.getElementById('admin-modal').classList.add('hidden');
+    }
+
+    function verifyAdminPass(e) {
+      e.preventDefault();
+      const pass = document.getElementById('admin-pass-input').value;
+      if (pass === ADMIN_PASS) {
+        isAdminUnlocked = true;
+        document.getElementById('admin-pass-input').value = '';
+        document.getElementById('admin-login').classList.add('hidden');
+        document.getElementById('admin-panel').classList.remove('hidden');
+        renderAdminProductList();
+        showToast('Owner Manager Unlocked');
+      } else {
+        showToast('Incorrect password. Default: aykara123');
+      }
+    }
+
+    function readFileAsDataURL(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => resolve(reader.result);
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function addNewProduct(e) {
+      e.preventDefault();
+      const name = document.getElementById('adm-name').value.trim();
+      const price = parseInt(document.getElementById('adm-price').value, 10);
+      const category = document.getElementById('adm-category').value;
+      const sizesRaw = document.getElementById('adm-sizes').value;
+      const sizes = sizesRaw.split(',').map(s => s.trim()).filter(Boolean);
+      const urlInput = document.getElementById('adm-img-url').value.trim();
+      const fileInput = document.getElementById('adm-img-file').files[0];
+      const desc = document.getElementById('adm-desc').value.trim();
+
+      let imageUrl = urlInput || 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80';
+      if (fileInput) {
+        try {
+          imageUrl = await readFileAsDataURL(fileInput);
+        } catch (err) {}
+      }
+
+      const newProd = {
+        id: Date.now(),
+        name,
+        category,
+        price: isNaN(price) ? 1999 : price,
+        sizes: sizes.length ? sizes : ['Standard'],
+        image: imageUrl,
+        desc
+      };
+
+      products.unshift(newProd);
+      saveProducts();
+      renderProducts();
+      renderAdminProductList();
+      e.target.reset();
+      document.getElementById('adm-sizes').value = 'S, M, L, XL';
+      showToast(`"${name}" added!`);
+    }
+
+    function deleteProduct(id) {
+      products = products.filter(p => p.id !== id);
+      saveProducts();
+      renderProducts();
+      renderAdminProductList();
+      showToast('Product removed');
+    }
+
+    function renderAdminProductList() {
+      const listEl = document.getElementById('adm-product-list');
+      const countEl = document.getElementById('adm-prod-count');
+      countEl.textContent = products.length;
+
+      listEl.innerHTML = products.map(p => `
+        <div class="flex items-center justify-between gap-3 bg-obsidian border gold-border p-2.5 text-xs">
+          <div class="flex items-center gap-3 min-w-0">
+            <img src="${p.image}" alt="${p.name}" class="w-10 h-12 object-cover border gold-border shrink-0" />
+            <div class="truncate">
+              <p class="text-ivory font-medium truncate">${p.name}</p>
+              <p class="text-[10px] text-muted">${p.category} • ₹${Number(p.price).toLocaleString('en-IN')}</p>
+            </div>
+          </div>
+          <button onclick="deleteProduct(${p.id})" class="text-red-400 hover:text-red-300 px-2.5 py-1.5 border border-red-500/30 text-[10px] uppercase shrink-0">
+            Delete
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function exportUpdatedHTML() {
+      const serialized = JSON.stringify(products, null, 6);
+      const docClone = document.documentElement.cloneNode(true);
+      const cloneScripts = docClone.querySelectorAll('script');
+      const targetScript = cloneScripts[cloneScripts.length - 1];
+      if (targetScript) {
+        targetScript.textContent = targetScript.textContent.replace(
+          /const defaultProducts = \[[\s\S]*?\n    \];/,
+          `const defaultProducts = ${serialized};`
+        );
+      }
+      const fullHtml = '<!DOCTYPE html>\n' + docClone.outerHTML;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(fullHtml).then(() => {
+          showToast('Updated HTML copied! Paste in QuickEdit & publish on Tiiny.host.');
+        }).catch(() => {
+          prompt('Copy updated HTML below:', fullHtml);
+        });
+      } else {
+        prompt('Copy updated HTML below:', fullHtml);
+      }
+    }
+
+    // PRODUCT MODAL
+    function openProductModal(id) {
+      const p = products.find(item => item.id === id);
+      if (!p) return;
+      const modal = document.getElementById('product-modal');
+      const content = document.getElementById('modal-content');
+
+      content.innerHTML = `
+        <div class="aspect-[4/5] bg-surface">
+          <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover" />
+        </div>
+        <div class="p-6 sm:p-8 flex flex-col justify-between space-y-5">
+          <div>
+            <p class="text-[10px] tracking-[0.24em] uppercase text-gold">${p.category}</p>
+            <h3 class="font-serif text-3xl text-ivory mt-1">${p.name}</h3>
+            <p class="text-lg text-gold-light font-medium mt-2">₹${Number(p.price).toLocaleString('en-IN')}</p>
+            <p class="text-xs text-muted leading-relaxed mt-4">${p.desc}</p>
+            <div class="mt-5">
+              <label class="block text-[10px] tracking-[0.2em] uppercase text-muted mb-2">Select Size</label>
+              <select id="modal-size" class="w-full bg-obsidian border gold-border px-3 py-2.5 text-xs text-ivory outline-none">
+                ${p.sizes.map(s => `<option value="${s}">${s}</option>`).join('')}
+              </select>
+            </div>
+          </div>
+          <button onclick="addToCart(${p.id}, document.getElementById('modal-size').value); closeProductModal();" class="w-full bg-gold hover:bg-gold-light text-obsidian font-semibold text-xs tracking-[0.22em] uppercase py-3.5 transition">
+            Add to Shopping Bag
+          </button>
+        </div>
+      `;
+      modal.classList.remove('hidden');
+    }
+
+    function closeProductModal() {
+      document.getElementById('product-modal').classList.add('hidden');
+    }
+
+    // CART LOGIC
+    function addToCart(productId, size) {
+      const product = products.find(p => p.id === productId);
+      if (!product) return;
+      const existing = cart.find(item => item.id === productId && item.size === size);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({ ...product, size, qty: 1 });
+      }
+      updateCartUI();
+      showToast(`${product.name} added to bag`);
+    }
+
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) cart.splice(index, 1);
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const countEl = document.getElementById('cart-count');
+      const itemsEl = document.getElementById('cart-items');
+      const subtotalEl = document.getElementById('cart-subtotal');
+      const checkoutForm = document.getElementById('checkout-form');
+
+      const totalQty = cart.reduce((sum, i) => sum + i.qty, 0);
+      const subtotal = cart.reduce((sum, i) => sum + i.price * i.qty, 0);
+
+      countEl.textContent = totalQty;
+      subtotalEl.textContent = `₹${subtotal.toLocaleString('en-IN')}`;
+
+      if (cart.length === 0) {
+        itemsEl.innerHTML = `<p class="text-sm text-muted text-center py-10">Your AYKARA shopping bag is currently empty.</p>`;
+        checkoutForm.classList.add('hidden');
+      } else {
+        checkoutForm.classList.remove('hidden');
+        itemsEl.innerHTML = cart.map((item, idx) => `
+          <div class="flex items-center justify-between gap-3 border-b gold-border pb-4">
+            <img src="${item.image}" alt="${item.name}" class="w-14 h-16 object-cover border gold-border" />
+            <div class="flex-1">
+              <p class="font-serif text-base text-ivory leading-snug">${item.name}</p>
+              <p class="text-[11px] text-muted">Size: ${item.size} • ₹${Number(item.price).toLocaleString('en-IN')}</p>
+              <div class="flex items-center space-x-3 mt-2">
+                <button onclick="changeQty(${idx}, -1)" class="w-6 h-6 border gold-border text-xs text-ivory hover:border-gold">-</button>
+                <span class="text-xs text-ivory">${item.qty}</span>
+                <button onclick="changeQty(${idx}, 1)" class="w-6 h-6 border gold-border text-xs text-ivory hover:border-gold">+</button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function openCart() {
+      document.getElementById('cart-drawer').classList.remove('hidden');
+    }
+    function closeCart() {
+      document.getElementById('cart-drawer').classList.add('hidden');
+    }
+
+    // SECURE CHECKOUT
+    function completeCheckout(e) {
+      e.preventDefault();
+      const name = document.getElementById('chk-name').value.trim();
+      const newOrderId = 'AYK-' + Math.floor(10000 + Math.random() * 90000);
+      const summary = cart.map(i => `${i.name} (${i.size}) x${i.qty}`).join(', ');
+
+      orders[newOrderId] = {
+        id: newOrderId,
+        customer: name,
+        items: summary,
+        statusStep: 1,
+        eta: 'Estimated Delivery in 2–4 Business Days',
+        hub: 'Order Confirmed at AYKARA Flagship Studio — Kangra, Dharamshala'
+      };
+
+      cart = [];
+      updateCartUI();
+      closeCart();
+
+      document.getElementById('tracking-input').value = newOrderId;
+      renderTrackingInfo(newOrderId);
+      document.getElementById('tracking').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Order Confirmed! Tracking ID: ${newOrderId}`);
+    }
+
+    // ORDER TRACKING
+    function fillDemoTracking() {
+      document.getElementById('tracking-input').value = 'AYK-10294';
+      renderTrackingInfo('AYK-10294');
+    }
+
+    function handleTrackOrder(e) {
+      e.preventDefault();
+      const id = document.getElementById('tracking-input').value.trim().toUpperCase();
+      renderTrackingInfo(id);
+    }
+
+    function renderTrackingInfo(id) {
+      const container = document.getElementById('tracking-result');
+      const order = orders[id];
+
+      if (!order) {
+        container.innerHTML = `<p class="text-sm text-red-400">No shipment found for ID "${id}". Try <span class="text-gold">AYK-10294</span> or place a test order.</p>`;
+        return;
+      }
+
+      const steps = ['Order Confirmed', 'Quality Inspected', 'In Priority Transit', 'Delivered'];
+      container.innerHTML = `
+        <div class="space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <p class="text-xs tracking-[0.2em] uppercase text-gold">Order ${order.id}</p>
+              <p class="text-sm text-ivory mt-1">Client: <span class="text-muted">${order.customer}</span> • Items: <span class="text-muted">${order.items}</span></p>
+            </div>
+            <span class="text-xs bg-gold/15 border gold-border text-gold-light px-3 py-1.5 self-start">${order.eta}</span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+            ${steps.map((step, i) => {
+              const active = i + 1 <= order.statusStep;
+              return `
+                <div class="border ${active ? 'border-gold bg-gold/10' : 'gold-border bg-obsidian'} p-3.5">
+                  <p class="text-[10px] tracking-[0.18em] uppercase ${active ? 'text-gold' : 'text-muted'}">Step 0${i + 1}</p>
+                  <p class="text-xs font-medium mt-1 ${active ? 'text-ivory' : 'text-muted'}">${step}</p>
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <p class="text-xs text-muted"><i class="fa-solid fa-truck-fast text-gold mr-2"></i>Latest Update: ${order.hub}</p>
+        </div>
+      `;
+    }
+
+    // REVIEWS
+    function renderReviews() {
+      const grid = document.getElementById('reviews-grid');
+      grid.innerHTML = reviews.map(r => `
+        <div class="border gold-border bg-obsidian p-6 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="text-gold text-xs tracking-widest mb-3">${'★'.repeat(r.rating)}</div>
+            <p class="text-sm text-ivory/90 leading-relaxed font-light italic">“${r.text}”</p>
+          </div>
+          <div class="pt-3 border-t gold-border flex items-center justify-between text-xs">
+            <span class="text-ivory font-medium">${r.name}</span>
+            <span class="text-muted">${r.city} • Verified</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleReviewForm() {
+      document.getElementById('review-form').classList.toggle('hidden');
+    }
+
+    function submitReview(e) {
+      e.preventDefault();
+      reviews.unshift({
+        name: document.getElementById('rev-name').value.trim(),
+        city: document.getElementById('rev-city').value.trim(),
+        rating: parseInt(document.getElementById('rev-rating').value, 10),
+        text: document.getElementById('rev-text').value.trim()
+      });
+      renderReviews();
+      e.target.reset();
+      toggleReviewForm();
+      showToast('Thank you! Your review is now live.');
+    }
+
+    // CONTACT FORM
+    function handleContactSubmit(e) {
+      e.preventDefault();
+      e.target.reset();
+      showToast('Inquiry received! Concierge will reply via Aykaraofficial01@gmail.com.');
+    }
+
+    // MOBILE MENU & TOAST
+    function toggleMobileMenu() {
+      document.getElementById('mobile-drawer').classList.toggle('hidden');
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'bg-charcoal border border-gold text-ivory text-xs tracking-wide px-4 py-3 shadow-xl flex items-center space-x-2.5';
+      toast.innerHTML = `<i class="fa-solid fa-sparkles text-gold"></i><span>${message}</span>`;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transition = 'opacity 0.4s';
+        setTimeout(() => toast.remove(), 400);
+      }, 3500);
+    }
+
+    // INITIALIZE
+    window.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      updateCartUI();
+      renderTrackingInfo('AYK-10294');
+      renderReviews();
+    });
+  </script>
+</body>
+</html>
